@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0086022,1,300.6,"5.3 years experience with Fine-tuning LLMs, Embeddings, NLP, LoRA"
+CAND_0077285,2,252.51,"5.5 years experience with Fine-tuning LLMs, Embeddings, NLP, LoRA"
+CAND_0020708,3,235.17,"4.2 years experience with Fine-tuning LLMs, NLP, TensorFlow"
+CAND_0002025,4,232.04,"5.9 years experience with Fine-tuning LLMs, NLP, TensorFlow"
+CAND_0049538,5,231.79,"5.8 years experience with Embeddings, PyTorch"
+CAND_0076163,6,229.68,6.9 years experience with PyTorch
+CAND_0044883,7,226.26,"6.3 years experience with Fine-tuning LLMs, Embeddings, PyTorch, TensorFlow"
+CAND_0028793,8,224.39,"7.2 years experience with Embeddings, NLP, LoRA, PyTorch"
+CAND_0049831,9,222.59,"5.4 years experience with Embeddings, NLP, LoRA"
+CAND_0051615,10,219.81,"4.6 years experience with Fine-tuning LLMs, NLP"
+CAND_0087494,11,218.4,"3.4 years experience with Fine-tuning LLMs, NLP, LoRA, PyTorch"
+CAND_0071974,12,216.41,"7.8 years experience with Embeddings, LoRA"
+CAND_0051630,13,212.99,"6.0 years experience with Embeddings, NLP, LoRA"
+CAND_0011162,14,209.88,"5.8 years experience with Embeddings, LoRA"
+CAND_0052328,15,207.19,"6.5 years experience with Fine-tuning LLMs, LoRA"
+CAND_0093912,16,206.69,5.3 years experience with Embeddings
+CAND_0008425,17,205.01,"7.8 years experience with NLP, LoRA, TensorFlow"
+CAND_0032515,18,204.85,"5.1 years experience with Fine-tuning LLMs, NLP, PyTorch"
+CAND_0039383,19,204.7,"7.1 years experience with NLP, LoRA"
+CAND_0038206,20,204.47,"3.5 years experience with Fine-tuning LLMs, Embeddings, NLP, PyTorch"
+CAND_0086151,21,203.56,"7.7 years experience with Embeddings, LoRA"
+CAND_0015493,22,203.06,"6.4 years experience with NLP, LoRA, PyTorch, TensorFlow"
+CAND_0011687,23,200.4,"7.8 years experience with Embeddings, PyTorch, TensorFlow"
+CAND_0069905,24,199.63,"6.6 years experience with LoRA, TensorFlow"
+CAND_0013613,25,199.59,"4.7 years experience with Fine-tuning LLMs, LoRA, TensorFlow"
+CAND_0001930,26,199.47,"6.9 years experience with Fine-tuning LLMs, Embeddings, NLP"
+CAND_0053591,27,199.22,5.3 years experience with Embeddings
+CAND_0052195,28,198.72,"6.3 years experience with NLP, LoRA"
+CAND_0047721,29,198.03,7.0 years experience with NLP
+CAND_0053695,30,196.91,"5.8 years experience with Embeddings, TensorFlow"
+CAND_0043228,31,196.72,6.8 years experience with NLP
+CAND_0067643,32,195.8,"6.0 years experience with Fine-tuning LLMs, NLP, LoRA"
+CAND_0027801,33,195.53,7.4 years experience with TensorFlow
+CAND_0037566,34,195.13,"6.9 years experience with NLP, LoRA, TensorFlow"
+CAND_0008978,35,194.14,"6.7 years experience with Fine-tuning LLMs, Embeddings, NLP"
+CAND_0059017,36,193.79,"6.8 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0077343,37,191.24,6.2 years experience with TensorFlow
+CAND_0016163,38,190.57,"6.7 years experience with Embeddings, LoRA, TensorFlow"
+CAND_0014440,39,190.14,"6.4 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0007411,40,189.44,"8.0 years experience with Fine-tuning LLMs, PyTorch, TensorFlow"
+CAND_0093799,41,188.47,"3.1 years experience with LoRA, PyTorch"
+CAND_0022720,42,188.06,"6.5 years experience with LoRA, PyTorch, TensorFlow"
+CAND_0074735,43,187.25,5.5 years experience with TensorFlow
+CAND_0074731,44,186.79,"6.6 years experience with LoRA, PyTorch, TensorFlow"
+CAND_0049808,45,186.09,"7.2 years experience with Embeddings, NLP, PyTorch"
+CAND_0061265,46,185.97,6.6 years experience with Embeddings
+CAND_0036184,47,185.73,"6.0 years experience with Embeddings, PyTorch"
+CAND_0060835,48,185.09,"6.6 years experience with Embeddings, PyTorch"
+CAND_0036291,49,185.07,"5.2 years experience with LoRA, PyTorch"
+CAND_0009516,50,184.96,6.9 years experience with NLP
+CAND_0036121,51,184.44,5.2 years experience with Embeddings
+CAND_0030827,52,184.4,5.4 years experience with NLP
+CAND_0049978,53,184.31,"6.6 years experience with Embeddings, LoRA, PyTorch"
+CAND_0090584,54,184.2,"5.1 years experience with Fine-tuning LLMs, Embeddings"
+CAND_0089552,55,184.01,"6.0 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0065633,56,183.47,3.5 years experience with LoRA
+CAND_0058517,57,183.24,"5.1 years experience with NLP, TensorFlow"
+CAND_0051003,58,183.22,"4.0 years experience with Fine-tuning LLMs, Embeddings, LoRA"
+CAND_0041402,59,183.19,6.3 years experience with LoRA
+CAND_0036173,60,183.1,"3.2 years experience with Fine-tuning LLMs, NLP"
+CAND_0060072,61,182.64,"5.7 years experience with Fine-tuning LLMs, Embeddings, PyTorch"
+CAND_0021729,62,182.31,"3.5 years experience with Fine-tuning LLMs, NLP, PyTorch, TensorFlow"
+CAND_0037944,63,181.77,"4.9 years experience with Embeddings, NLP"
+CAND_0039754,64,181.75,"16.2 years experience with Fine-tuning LLMs, NLP, TensorFlow"
+CAND_0081852,65,181.56,5.9 years experience with LoRA
+CAND_0042506,66,181.27,"4.2 years experience with Fine-tuning LLMs, NLP, TensorFlow"
+CAND_0044222,67,180.91,"7.7 years experience with Fine-tuning LLMs, NLP"
+CAND_0092706,68,180.86,5.8 years experience with Fine-tuning LLMs
+CAND_0045250,69,180.74,"6.6 years experience with Embeddings, NLP, LoRA, TensorFlow"
+CAND_0091909,70,180.58,6.9 years experience with 
+CAND_0081846,71,180.19,"6.7 years experience with Embeddings, PyTorch"
+CAND_0008239,72,180.17,4.0 years experience with PyTorch
+CAND_0002706,73,179.86,"6.9 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0080794,74,179.81,6.2 years experience with PyTorch
+CAND_0018499,75,179.7,7.2 years experience with Embeddings
+CAND_0007567,76,179.59,"6.1 years experience with Fine-tuning LLMs, NLP, PyTorch"
+CAND_0001056,77,178.79,"5.1 years experience with Embeddings, LoRA, TensorFlow"
+CAND_0037980,78,178.71,"9.0 years experience with NLP, LoRA, PyTorch"
+CAND_0090681,79,178.31,"5.2 years experience with LoRA, PyTorch"
+CAND_0017147,80,177.65,"4.7 years experience with LoRA, PyTorch"
+CAND_0003977,81,177.51,"4.6 years experience with Embeddings, NLP, PyTorch"
+CAND_0095567,82,177.26,"5.1 years experience with Fine-tuning LLMs, PyTorch"
+CAND_0002344,83,176.76,"4.7 years experience with NLP, TensorFlow"
+CAND_0075439,84,176.71,"4.3 years experience with Embeddings, LoRA"
+CAND_0001610,85,176.4,"3.0 years experience with Fine-tuning LLMs, NLP, PyTorch"
+CAND_0088025,86,176.37,"8.6 years experience with NLP, LoRA, TensorFlow"
+CAND_0097079,87,176.15,5.7 years experience with NLP
+CAND_0042029,88,176.05,"6.5 years experience with Embeddings, NLP, PyTorch"
+CAND_0012957,89,175.85,"4.9 years experience with Fine-tuning LLMs, Embeddings"
+CAND_0066999,90,175.11,5.9 years experience with Embeddings
+CAND_0081480,91,175.01,"5.6 years experience with Fine-tuning LLMs, PyTorch"
+CAND_0055992,92,174.91,"16.9 years experience with Fine-tuning LLMs, Embeddings"
+CAND_0065277,93,174.8,6.3 years experience with Fine-tuning LLMs
+CAND_0020350,94,174.69,"5.8 years experience with Fine-tuning LLMs, NLP, LoRA"
+CAND_0084819,95,174.46,"4.5 years experience with LoRA, PyTorch"
+CAND_0080534,96,174.33,"3.8 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0005649,97,173.99,"7.4 years experience with Fine-tuning LLMs, TensorFlow"
+CAND_0044855,98,173.88,"6.6 years experience with Embeddings, NLP"
+CAND_0094023,99,173.63,3.5 years experience with LoRA
+CAND_0022127,100,173.62,5.5 years experience with 
